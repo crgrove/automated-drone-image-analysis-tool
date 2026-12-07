@@ -5,7 +5,7 @@ The Automated Drone Image Analysis Tool (ADIAT) provides a platform through with
 
 This tool was developed by Texas Search and Rescue (TEXSAR) as an open source project for the SAR community.
 
-For more information about this project or to download the Windows Installer, please visit: https://www.texsar.org/automated-drone-image-analysis-tool/
+For more information about this project or to download the installers, please visit: https://sartechnology.org/projects/adiat/adiat-desktop/
 
 Features
 --------
@@ -63,4 +63,4 @@ be generated like this
  User Contributions
 --------------------
 
-If you are interesting in contributing to this project by either enhancing an existing capability or adding new features/algorithms please reach out to us at charlie.grove@texsar.org
+If you are interesting in contributing to this project by either enhancing an existing capability or adding new features/algorithms please reach out to us at adiat@sartechnology.org
